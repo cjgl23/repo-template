@@ -19,4 +19,4 @@ concurrency:
 
 jobs:
   security:
-    uses: cjgl23/github-workflows/.github/workflows/security.yml@05a2d589b544697902b42d2c7718c0e557ebe222
+    uses: cjgl23/github-workflows/.github/workflows/security.yml@11d82ca11f71d4a232201119b960835aca8cb536
