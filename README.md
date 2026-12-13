@@ -9,7 +9,7 @@ Use this GitHub template to create new repositories with secure CI and repositor
 
 Both callers are pinned to the immutable, post-merge-validated `cjgl23/github-workflows` commit:
 
-`b25f7e44fd55ce5efd4c57175557e00789d64070`
+`05a2d589b544697902b42d2c7718c0e557ebe222`
 
 The template intentionally does **not** include automatic Release or deployment automation. Add those only after the repository's release/versioning policy is defined.
 
